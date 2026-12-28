@@ -1,4 +1,5 @@
 local AddOnName, KeystonePolaris = ...;
+local L = LibStub("AceLocale-3.0"):GetLocale(AddOnName)
 
 local _G = _G;
 -- Cache frequently used global functions for better performance
@@ -321,7 +322,7 @@ function KeystonePolaris:InitializeMinimapIcon()
             OnEnter = function(frame)
                 GameTooltip:SetOwner(frame, "ANCHOR_LEFT")
                 GameTooltip:AddLine("Keystone Polaris")
-                GameTooltip:AddLine("Click to open options", 1, 1, 1)
+                GameTooltip:AddLine(L["Click to open options"], 1, 1, 1)
                 GameTooltip:Show()
             end,
             OnLeave = function()
