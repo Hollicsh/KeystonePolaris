@@ -1,4 +1,4 @@
-local AddOnName, KeystonePolaris = ...;
+local AddOnName, KeystonePolaris = ...
 local L = LibStub("AceLocale-3.0"):GetLocale(AddOnName)
 
 local _G = _G;
