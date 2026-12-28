@@ -43,6 +43,7 @@ L["SEASON_STARTS_SOON_TBD"] = "Next season starts soon (date to be announced)."
 L["WEEKDAY_NEXT_FORMAT"] = "(next %s)"
 
 -- UI Strings
+L["Click to open options"] = "Click to open options"
 L["MODULES"] = "Modules"
 L["MODULES_SUMMARY_HEADER"] = "Modules Overview"
 L["MODULES_SUMMARY_INTRO"] = "Quick tour of available modules:"
