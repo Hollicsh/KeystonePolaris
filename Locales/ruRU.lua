@@ -42,6 +42,7 @@ L["SEASON_STARTS_SOON_TBD"] = "Новый сезон скоро начнётся
 L["WEEKDAY_NEXT_FORMAT"] = "(след. %s)"
 
 -- UI Strings
+L["Click to open options"] = "ЛКМ — открыть настройки"
 L["MODULES"] = "Модули"
 L["MODULES_SUMMARY_HEADER"] = "Обзор модулей"
 L["MODULES_SUMMARY_INTRO"] = "Краткий обзор доступных модулей:"
